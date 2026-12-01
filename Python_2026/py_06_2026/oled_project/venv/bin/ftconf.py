@@ -1,4 +1,4 @@
-#!/home/exin/Workspace/Python/Python_2026/py_06_2026/oled_project/venv/bin/python3
+#!/home/exin/Workspace/Python/Python_2026/py_06_2026/oled_project/venv/bin/python
 
 """Simple FTDI EEPROM configurator.
 """

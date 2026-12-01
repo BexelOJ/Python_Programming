@@ -1,4 +1,3 @@
-```bash
 #!/bin/bash
 
 # Python Data Structures - 27 November 2026
@@ -38,6 +37,4 @@ done
 echo
 echo "Total files expected: ${#FILES[@]}"
 echo "Total Python files: $(find . -maxdepth 1 -type f -name 'py_20261127_*.py' | wc -l)"
-```
-
 
